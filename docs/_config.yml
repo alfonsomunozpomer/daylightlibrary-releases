@@ -1,0 +1,8 @@
+# The manual, published with GitHub Pages from the public repository (Settings, Pages, branch main, /docs).
+title: Daylight Library
+description: The manual for Daylight Library, an app for the Daylight DC-1 tablet that keeps and reads a personal library of PDFs and EPUBs.
+markdown: kramdown
+kramdown:
+  toc_levels: 2..3
+  # Keep "..." and "--" as typed.
+  smart_quotes: apos,apos,quot,quot

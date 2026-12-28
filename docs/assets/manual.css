@@ -1,0 +1,70 @@
+/* Black ink on white paper, like the app, so the manual also reads well on the DC-1's own
+   reflective, monochrome screen: no colour-only meaning, no shadows, no motion. */
+:root {
+  --ink: #000;
+  --paper: #fff;
+  --bar: #f7f7f7;
+  --line: #c4c4c4;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Iowan Old Style", Charter, "Noto Serif", Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+html { color-scheme: light; scroll-padding-top: 1rem; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.125rem/1.6 var(--serif);
+}
+
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 6rem; }
+
+.skip { position: absolute; left: -999rem; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--paper); padding: .5rem 1rem; border: 2px solid; }
+
+h1, h2, h3, th, figcaption { font-family: var(--sans); line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 2.25rem; font-weight: 700; margin: 0 0 1rem; }
+h2 { font-size: 1.6rem; margin: 3.5rem 0 1rem; padding-top: 1rem; border-top: 2px solid var(--ink); }
+h3 { font-size: 1.15rem; margin: 2.25rem 0 .5rem; }
+p, ul, ol { margin: 0 0 1rem; }
+li { margin-bottom: .4rem; }
+li > ul { margin-top: .4rem; }
+
+a { color: inherit; text-underline-offset: .15em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+/* Bold in the manual always names something on screen. */
+strong { font-family: var(--sans); font-size: .93em; font-weight: 650; }
+code { font: .88em ui-monospace, "Roboto Mono", Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+
+/* Contents. */
+#markdown-toc { font-family: var(--sans); font-size: 1rem; list-style: none; padding: 1.25rem; margin: 2rem 0; background: var(--bar); border: 1px solid var(--line); border-radius: .75rem; columns: 17rem 2; column-gap: 2rem; }
+#markdown-toc > li { break-inside: avoid; font-weight: 650; margin-bottom: .9rem; }
+#markdown-toc ul { list-style: none; padding: 0; margin: .1rem 0 0; font-weight: 400; }
+#markdown-toc a { display: block; padding: .2rem 0; text-decoration: none; }
+#markdown-toc a:hover { text-decoration: underline; }
+
+table { border-collapse: collapse; width: 100%; margin: 0 0 1.5rem; font-size: 1rem; line-height: 1.45; }
+th, td { text-align: left; vertical-align: top; padding: .6rem .9rem .6rem 0; border-bottom: 1px solid var(--line); }
+th { border-bottom: 2px solid var(--ink); font-size: .95rem; }
+
+blockquote { margin: 0 0 1.25rem; padding: .9rem 1.1rem; border: 2px solid var(--ink); border-radius: .5rem; }
+blockquote > :last-child { margin-bottom: 0; }
+
+figure { margin: 1.5rem 0; }
+figure svg { display: block; width: 100%; max-width: 19rem; height: auto; margin: 0 auto; }
+figure img { display: block; width: 100%; max-width: 24rem; height: auto; margin: 0 auto; border: 1px solid var(--line); border-radius: .5rem; }
+figure.wide img { max-width: 100%; }
+figure.small img { max-width: 19rem; border: 0; border-radius: 0; }
+figure text { font-family: var(--sans); fill: var(--ink); }
+figcaption { font-size: .95rem; text-align: center; margin: .75rem auto 0; max-width: 34rem; }
+
+@media print {
+  main { max-width: none; padding: 0; }
+  body { font-size: 11pt; }
+  h2, h3 { break-after: avoid; }
+  figure { break-inside: avoid; }
+}
