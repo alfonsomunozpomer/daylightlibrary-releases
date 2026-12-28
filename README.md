@@ -1,7 +1,7 @@
 # Daylight Library
 
 > [!IMPORTANT]
-> Read this first: [the story of how](https://github.com/alfonsomunozpomer/daylightlibrary-releases/blob/main/STORY.md) this app came to be (unlike the rest of this repo, these are my words and no AI was used in this doc)
+> [Read this first: the story of how this app came to be (unlike the rest of this repo, these are my words and no AI was used in this doc)](https://github.com/alfonsomunozpomer/daylightlibrary-releases/blob/main/STORY.md)
 
 An Android app for the [Daylight Computer DC-1](https://daylightcomputer.com/) that keeps and reads a personal library:
 PDF, EPUB, Markdown and HTML files, in one ordinary folder on the tablet.
