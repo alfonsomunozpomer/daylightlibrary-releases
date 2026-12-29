@@ -1004,6 +1004,13 @@ All of this is in **Settings**.
 2. Tap **Back up** and pick where to save it, outside the library folder, for example on a USB drive.
 3. Keep the app open until it finishes. A locked backup takes longer.
 
+If you pick an older backup to replace, the app makes the new one first and only then puts it in its place, so a crash or a
+flat battery while it is made leaves the older one as it was. This needs free space on the tablet for a second copy of the backup. Without it, the older backup is
+written over directly, so choose a new name if you want to be sure to keep it until the new one is finished. **Cancel** is grey while the older
+backup is being replaced. If that is interrupted, the app keeps the finished backup and puts it in place the next time it opens. If it
+can't, for example because the USB drive is not there, it tells you once and keeps trying for a week. Then back up again, to a new file.
+Replacing an older backup takes at least 15 seconds, as Android needs that long to remember that the app may write to the file.
+
 A backup is one ZIP file, of one of two types:
 
 - **With documents**, to keep your library safe or move it to another tablet. It holds the files, your reading
