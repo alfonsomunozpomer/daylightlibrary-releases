@@ -1009,6 +1009,8 @@ flat battery while it is made leaves the older one as it was. This needs free sp
 written over directly, so choose a new name if you want to be sure to keep it until the new one is finished. **Cancel** is grey while the older
 backup is being replaced. If that is interrupted, the app keeps the finished backup and puts it in place the next time it opens. If it
 can't, for example because the USB drive is not there, it tells you once and keeps trying for a week. Then back up again, to a new file.
+In one rare case it says nothing: if the tablet restarts just as the replacing begins, the older backup can stay as it was and the
+new one is dropped, so back up again after such a restart.
 Replacing an older backup takes at least 15 seconds, as Android needs that long to remember that the app may write to the file.
 
 A backup is one ZIP file, of one of two types:
