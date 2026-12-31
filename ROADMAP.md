@@ -15,19 +15,26 @@ Version 1 keeps, finds and reads a library of PDF, EPUB, Markdown and HTML files
 - **Writing:** handwriting and a calligraphy pen in PDFs, saved in the file itself, and marked text in every format.
 - **Upkeep:** backups with an optional password, and titles, authors and tags filled in by Claude if you want.
 
-Version 1.28 completed it. From here, 1.x gets only bug fixes and small corrections.
+Version 1.28 completed it, and 1.29.2 is the newest release. From here, bugs are fixed in version 2.
 
-## Version 2: notebooks, in alpha
+## Version 2: notebooks, in beta
 
 A document can have a notebook: a PDF of its own to write in, kept beside it, so the document gets no extra pages.
 
-- Blank pages for free notes.
 - Notes that belong to a page of a PDF, or to words in any format, with a way back to them.
-- Copies of the PDF pages you have marked, gathered in one place.
-- Typed comments on words in PDFs.
+- Blank pages for free notes, and notebooks without a document.
+- Pages with lines, dots or squares.
+- A PDF you already have, used as a notebook or added to one.
+- Notebooks in backups with documents.
 
-This is being built and tried out on the tablet. Still to do are using a PDF you already have as a notebook, and
-including notebooks in backups. The final 2.0 comes when notebooks work well, after alpha and beta versions.
+Version 2 also brings:
+
+- Typed comments on words, in every format.
+- Everything you have marked in a document, gathered in one list.
+- Words looked up in Wikipedia, or translated with an app or service that you choose.
+
+All of this is built and is being tried out on the tablet. Release candidates come next, and the final 2.0 when they work well. Until then,
+1.29.2 is the version to download.
 
 ## Later
 

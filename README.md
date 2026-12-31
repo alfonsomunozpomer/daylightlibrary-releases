@@ -56,6 +56,20 @@ The documents in the pictures are made up.
   your documents sent, and the [manual](https://alfonsomunozpomer.github.io/daylightlibrary-releases/#ask-claude-to-fill-in-the-details) says what.
 - **Backups** of the whole library in one ZIP file, with a password if you like.
 
+## Coming in version 2
+
+Version 2 is in beta, and release candidates come next. It is not released yet: the version to download is 1.29.2, which has everything
+above. Version 2 adds:
+
+- **Notebooks.** Every document can have pages of its own to write on, in a PDF kept beside it, so the document doesn't change. A note can belong to a
+  page of a PDF, or to words in any format, and leads back to them.
+- **Comments** that you type on selected words, in every format.
+- **Everything you marked in a document, in one list,** under its chapters.
+- **Words looked up or translated:** in Wikipedia, and with Offline Translator, a free app that works on the tablet, or with Google Translate or
+  Claude if you choose one of them.
+
+The [roadmap](ROADMAP.md) says more about it.
+
 ## Install and update
 
 You need a Daylight DC-1. The app requires Android 13 or later and a 64-bit ARM processor, and has not been tried on other tablets.
