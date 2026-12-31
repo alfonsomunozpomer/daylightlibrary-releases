@@ -41,6 +41,14 @@ The documents in the pictures are made up.
 - **EPUB, Markdown and HTML files** can be read in pages or as one text that scrolls, with your choice of text size, fonts, margins and
   line spacing.
 - **Saved web pages** open at their article, without the menus around it.
+- **Words looked up or translated:** in Wikipedia, and with Offline Translator, a free app that works on the tablet, or with Google Translate or
+  Claude if you choose one of them.
+
+### Gives you notebooks
+
+- **Notebooks of your own,** on blank, ruled, Cornell, dotted or grid paper. Each is an ordinary PDF.
+- **Linked to your documents.** Every document can have pages of its own to write on, in a PDF kept beside it, so the document doesn't change. A note can belong to a
+  page of a PDF, or to words in any format, and leads back to them.
 
 ### Lets you write
 
@@ -48,27 +56,16 @@ The documents in the pictures are made up.
 - **In a PDF the pen writes and a finger turns the page.** There is nothing to switch on first.
 - **Copy text, or highlight, underline or strike it out,** in every format: hold a finger on a word and drag.
   In EPUB, Markdown and HTML files the app keeps the marks, and the file doesn't change.
+- **Comments** that you type on selected words, in every format.
+- **Everything you marked in a document, in one list,** under its chapters.
 
 ### Looks after them
 
 - **Titles, authors, dates and tags** that you edit are saved in the PDF or EPUB itself.
-- **Claude can fill them in,** if you want. This needs your own Anthropic API key, and Anthropic bills you for it. Only then is anything from
-  your documents sent, and the [manual](https://alfonsomunozpomer.github.io/daylightlibrary-releases/#ask-claude-to-fill-in-the-details) says what.
+- **Claude can fill them in,** if you want. This needs your own Anthropic API key, and Anthropic bills you for it. Parts of
+  your documents are sent to Anthropic only when you ask Claude for this or for a translation, and the
+  [manual](https://alfonsomunozpomer.github.io/daylightlibrary-releases/#ask-claude-to-fill-in-the-details) says what.
 - **Backups** of the whole library in one ZIP file, with a password if you like.
-
-## Coming in version 2
-
-Version 2 is in beta, and release candidates come next. It is not released yet: the version to download is 1.29.2, which has everything
-above. Version 2 adds:
-
-- **Notebooks.** Every document can have pages of its own to write on, in a PDF kept beside it, so the document doesn't change. A note can belong to a
-  page of a PDF, or to words in any format, and leads back to them.
-- **Comments** that you type on selected words, in every format.
-- **Everything you marked in a document, in one list,** under its chapters.
-- **Words looked up or translated:** in Wikipedia, and with Offline Translator, a free app that works on the tablet, or with Google Translate or
-  Claude if you choose one of them.
-
-The [roadmap](ROADMAP.md) says more about it.
 
 ## Install and update
 

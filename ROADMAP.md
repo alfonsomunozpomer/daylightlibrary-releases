@@ -15,9 +15,9 @@ Version 1 keeps, finds and reads a library of PDF, EPUB, Markdown and HTML files
 - **Writing:** handwriting and a calligraphy pen in PDFs, saved in the file itself, and marked text in every format.
 - **Upkeep:** backups with an optional password, and titles, authors and tags filled in by Claude if you want.
 
-Version 1.28 completed it, and 1.29.2 is the newest release. From here, bugs are fixed in version 2.
+Version 1.28 completed it, and 1.29.2 was its last release. From here, bugs are fixed in version 2.
 
-## Version 2: notebooks, in beta
+## Version 2: notebooks, released
 
 A document can have a notebook: a PDF of its own to write in, kept beside it, so the document gets no extra pages.
 
@@ -33,14 +33,14 @@ Version 2 also brings:
 - Everything you have marked in a document, gathered in one list.
 - Words looked up in Wikipedia, or translated with an app or service that you choose.
 
-All of this is built and is being tried out on the tablet. Release candidates come next, and the final 2.0 when they work well. Until then,
-1.29.2 is the version to download.
+All of this is in 2.0.0, the version to download.
+
+## Next
+
+- **2.1: more choice of AI models** for filling in a document's details, from more than one provider, with the cost
+  per document shown, and words of a document added to a note from the note itself.
+- **2.2: a dark mode.**
 
 ## Later
 
-Ideas for after 2.0, in no fixed order:
-
-- **More choice of AI models** for filling in a document's details, from more than one provider, with the cost
-  per document shown.
-- **A dark mode.**
 - **Articles from the web**, added to the library by their address.
