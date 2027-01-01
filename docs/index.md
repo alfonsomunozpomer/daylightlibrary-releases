@@ -291,6 +291,7 @@ A document is **Unread**, **Reading** or **Read**, and every document you add st
 beside it and then **Status**, or **Status** at the top right of the bars while reading, to see which it is. Then tap **Start** when
 you begin reading it and **Finish** when you are done. Opening a document does not change its status, but the
 app offers to mark it as read when you tap to go on from its last page, or from the end of its text in **Continuous**.
+**Mark as read** there also closes the document, and you are back where you opened it.
 
 The same window names the document and shows when it was added to the library, started and finished. It stays
 open until you tap the cross or outside it, or go back. *Not yet* means that the document hasn't got that far, and *Not

@@ -33,7 +33,7 @@ Version 2 also brings:
 - Everything you have marked in a document, gathered in one list.
 - Words looked up in Wikipedia, or translated with an app or service that you choose.
 
-All of this is in 2.0.0, the version to download.
+All of this is released, and is in the version to download.
 
 ## Next
 
