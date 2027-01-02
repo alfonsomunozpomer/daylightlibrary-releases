@@ -49,6 +49,9 @@ The documents in the pictures are made up.
 - **Notebooks of your own,** on blank, ruled, Cornell, dotted or grid paper. Each is an ordinary PDF.
 - **Linked to your documents.** Every document can have pages of its own to write on, in a PDF kept beside it, so the document doesn't change. A note can belong to a
   page of a PDF, or to words in any format, and leads back to them.
+- **At the press of a button.** Assign the DC-1's Action or Walkie-Talkie button to the app in the tablet's settings, and it opens Daylight Library from anywhere.
+  While you read, it switches between the document and its notebook: to the note for what you are reading, or a new one, and back. The
+  [manual](https://alfonsomunozpomer.github.io/daylightlibrary-releases/#open-or-add-a-note-with-a-button) has the steps.
 
 ### Lets you write
 

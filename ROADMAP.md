@@ -33,13 +33,19 @@ Version 2 also brings:
 - Everything you have marked in a document, gathered in one list.
 - Words looked up in Wikipedia, or translated with an app or service that you choose.
 
+Version 2.1 adds:
+
+- **A Select icon** beside Library and Browse, to pick several documents at once without holding one down.
+- **Documents that open as you left them:** the same zoom, place on the page and locks.
+- **Titles for new notebooks**, which go in the folder you are in.
+
 All of this is released, and is in the version to download.
 
 ## Next
 
-- **2.1: more choice of AI models** for filling in a document's details, from more than one provider, with the cost
-  per document shown, and words of a document added to a note from the note itself.
-- **2.2: a dark mode.**
+- **2.2: a choice of AI vendor:** choose which company's AI fills in a document's details, not only Claude, and see
+  the cost per document. Also, words of a document added to a note from the note itself.
+- **2.3: a dark mode.**
 
 ## Later
 

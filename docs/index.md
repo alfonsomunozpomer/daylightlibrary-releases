@@ -112,8 +112,9 @@ Tap **⋮** beside a document in the Inbox. Its [actions](#the-actions-of-a-docu
 - **Move to folder**, the arrow into a folder, lets you pick a folder.
 - **Remove**, the bin, moves it to the Trash.
 
-To deal with the whole Inbox at once, tap **Move all** and pick a folder, or **Remove all** to move
-everything in it to the Trash. **Restore** in the Trash brings a document back to the Inbox.
+To deal with the whole Inbox at once, tap the ticked box beside **Library** and **Browse**, then **Select all**, and
+an icon at the bottom: the arrow into a folder moves everything to a folder you pick, and the bin moves it to the Trash. See
+[Work on many documents at once](#work-on-many-documents-at-once). **Restore** in the Trash brings a document back to the Inbox.
 
 ### Add Markdown and HTML files that are in the library folder
 
@@ -358,7 +359,7 @@ Folders in the **Library** view are real folders inside your library folder.
   caret, which goes back up.
 - **Make a folder** with **New folder**, the folder with a plus. It goes inside the folder that is
   open. The Inbox, the Notebooks and the Trash cannot hold new folders.
-- **Make a notebook** with **New notebook**, the black button with a notepad beside it, which asks for the folder. See [Notebooks without a document](#notebooks-without-a-document).
+- **Make a notebook** with **New notebook**, the black button with a notepad beside it, in the folder that is open, and type its title. See [Notebooks without a document](#notebooks-without-a-document).
 
 Each folder's row says what is in it and in the folders inside it, for example *12 documents, 3 other
 files*. Other files are those the library does not show, such as pictures or notes. *Empty* means that
@@ -415,14 +416,15 @@ star changed, so a document that was a favourite before stays one.
 The bar also shows, with **Undo**, when a document leaves the list you are looking at because you removed it from your favourites or changed
 its status in **Browse**. If something can't be undone, for example because another file has taken its old name, the app says why.
 
-What you removed can still be restored from [the Trash](#the-trash) later. **Delete** and **Empty Trash** can't be undone.
+What you removed can still be restored from [the Trash](#the-trash) later. **Delete** can't be undone.
 
 ### Work on many documents at once
 
-1. Touch and hold a document or folder. The rows slide right, every document and folder gets a box, and the one you
-   held is selected. The Inbox, the Notebooks and the Trash can't be selected, but what is in them can: open them first.
-2. Tap the ones you want. The box at the top selects everything in the list, or nothing when everything is
-   selected already. It says how many are selected.
+1. Tap the ticked box at the top, to the right of **Library** and **Browse**. It turns black, the rows slide right, and every
+   document and folder gets a box. The Inbox, the Notebooks and the Trash can't be selected, but the documents in the Inbox and
+   the Trash can: open them first. The ticked box is grey where there is nothing to select.
+2. Tap the ones you want. **Select all** selects everything in the list, or nothing when everything is
+   selected already. At its right is how many are selected.
 3. Tap an icon at the bottom:
    - The star adds the selected documents to your favourites. It is filled when all of them are favourites already, and
      then removes them from your favourites. It leaves folders and what is in them as they are, so it is grey when you
@@ -430,7 +432,8 @@ What you removed can still be restored from [the Trash](#the-trash) later. **Del
    - The arrow into a folder lets you pick a folder to move them to, as for one document.
    - The bin moves them to the Trash.
    - In the Trash, there are two buttons with words instead: **Restore**, and **Delete**, which asks first.
-4. Tap **Done**, or use Android's Back, to stop selecting.
+4. To stop selecting, tap the black ticked box again, or use Android's Back. Selecting also stops by itself once the documents are
+   moved, removed, restored or deleted.
 
 <figure>
 <img src="assets/images/select.png" width="1184" height="1584" loading="lazy" alt="Three documents with boxes, two of them ticked, and a star, an arrow into a folder and a bin at the bottom.">
@@ -501,8 +504,9 @@ appear in **Browse**. Open it and tap **⋮** beside an item. A document has **S
   library does not show, such as pictures or notes. A document's [notebook](#notebooks) goes with it, and the question says how many pages it has. One that is [a PDF kept in its
   folder](#import-a-pdf-as-a-notebook) stays, unless you tick the box in the question.
 
-**Empty Trash**, at the top, deletes everything in it. It asks once, and says how many documents and other files
-go. The marks and comments in EPUBs, Markdown and HTML files in it go too. To restore or delete only some, [select them](#work-on-many-documents-at-once).
+To empty the Trash, tap the ticked box beside **Library** and **Browse**, then **Select all**, and **Delete** in the bar below. That deletes its folders and everything else in it,
+also files that the library does not show. The app asks once, says how many documents and other files go, and that it can't be undone. The marks and comments in EPUBs, Markdown and HTML files in it
+go too. To restore or delete only some, [tick only those](#work-on-many-documents-at-once).
 
 ### Changes made in other apps
 
@@ -516,7 +520,9 @@ see [Clean up old records](#clean-up-old-records).
 
 ## Reading
 
-Documents open full screen, on the page where you left them.
+Documents open full screen, on the page where you left them. One that was zoomed in opens at the same zoom and the same part of the
+page, and the [locks of the zoom](#lock-the-zoom) and of the [direction](#move-in-one-direction-only) are as you left them. Each document keeps its own, and so does its
+[notebook](#notebooks).
 
 A very long EPUB can take many seconds to open the first time, because the app has to lay out the whole book to number its
 pages. A bar shows how far it is. A book with thousands of formulas takes longer still that first time, before the bar comes,
@@ -584,8 +590,10 @@ While the zoom is locked:
 - A search still moves the page to show its match.
 - A page of another size keeps the zoom, and moves only as much as it takes to stay on the page.
 
-Tap the icon again to unlock. Tapping twice in the middle shows the whole page and unlocks it too, and so does closing
-the document or opening **Details**.
+Tap the icon again to unlock. Tapping twice in the middle shows the whole page and unlocks it too.
+
+The lock stays when you close the document, open **Details** or turn the tablet, and only holds for that document. An EPUB whose pages have changed since, for example
+because the tablet lies on its side now, opens at the top of its page at the same zoom.
 
 ### Move in one direction only
 
@@ -596,7 +604,7 @@ Two arrows with a padlock, beside the magnifying glass with a padlock, stop that
 - **The arrow from side to side** keeps the page from moving up or down, to go along a wide slide or table.
 
 The one that is on shows white on black, with its padlock closed. Turning one on turns the other off. Tap it again to
-unlock. Closing the document or opening **Details** unlocks it too.
+unlock. Each document keeps this lock too when you close it.
 
 The arrows only limit dragging. You can still pinch to zoom, unless you [lock the zoom](#lock-the-zoom) too, and a search still moves the page to show its match.
 
@@ -1093,22 +1101,25 @@ The slider is grey when the document can't be shown, for example because its pas
 ### Notebooks without a document
 
 For notes that aren't about a document, make a notebook on its own. Tap **New notebook**, the black button with a notepad and a plus, in the **Library** view
-or in **Browse**. The app asks where to put it, starting at **Notebooks**. Tap **Make notebook** to keep it there, with your
-[other notebooks](#find-your-notebooks), or choose a folder first: the caret goes up to the library folder, which lists the others.
+or in **Browse**. It goes in the folder that is open. From **Browse**, it goes in the folder that you last had open in **Library**. The title of the window says which.
+To keep it with your [other notebooks](#find-your-notebooks), open **Notebooks** first. In the Trash the button is grey.
+
+The app asks for the title and suggests the day, such as **Notebook, 29 December 2026**, with a number for others in the same folder. Type another title, which replaces it, or leave it.
+Then press Enter on the keyboard to make the notebook, or tap **Cancel**.
 
 <figure>
-<img src="assets/images/new-notebook.png" width="1184" height="1584" loading="lazy" alt="A window called New notebook over the library. It shows Library / Notebooks with a caret at its left, and below it Cancel and Make notebook.">
-<figcaption>Where a new notebook goes</figcaption>
+<img src="assets/images/new-notebook.png" width="1184" height="1584" loading="lazy" alt="A window called New notebook in Papers over the folder. It has a box for the title, with Notebook, 1 January 2027 in it and selected, and below it only Cancel.">
+<figcaption>The title of a new notebook</figcaption>
 </figure>
 
-It opens on a blank page like the [last one you picked](#page-style-and-size). If you leave it as it is, without writing, adding a page, changing its
+It opens on a blank page like the [last one you picked](#page-style-and-size). If you kept the suggested title and leave the notebook as it is, without writing, adding a page, changing its
 style or size, or giving it another title, a keyword or a star, it isn't kept.
 
 It is a document of your library like any other, in **Browse** too. You can search for its title, make it a favourite, tag it, move it, rename its file or remove it. These are different:
 
 - Its row has a notepad and its number of pages. It has no reading status or progress, so **Browse** doesn't count it under any status.
-- It is called after the day you made it, such as **Notebook, 29 December 2026**, with a number for others in the same place. To give it another title, tap **Details**, which has only the
-  title and the keywords. **Fill in details** leaves these notebooks out.
+- Its file is called after its title, without characters that a file name can't have, and with a number if another file in the folder has that name. To change the title later, tap
+  **Details**, which has only the title and the keywords. **Fill in details** leaves these notebooks out.
 - [Its pages](#add-move-and-remove-pages) are about nothing else, so they have no plus sign for another note, no slider and no links. **Import PDF** adds the pages of a PDF at the end, with
   **Undo** for 10 seconds.
 - The bin on its only page moves the whole notebook to the Trash, with **Undo**.
@@ -1206,7 +1217,8 @@ The line at the top of a note follows its links, such as **Pages 3, 5 and 7**. A
 
 ### Open or add a note with a button
 
-A button of the DC-1, such as the Walkie-Talkie button at its side, can open or add a note. Set it up once, in the tablet's own settings:
+A button of the DC-1, such as the Action or the Walkie-Talkie button, can open the app and, while you read, switch between the document and its
+notebook, where it opens or adds a note. Set it up once, in the tablet's own settings:
 
 1. Go to **Key Mapper**.
 2. Choose a button, and how to use it: press, hold or double-press.
@@ -1494,10 +1506,10 @@ Replacing an older backup takes at least 15 seconds, as Android needs that long 
 A backup is one ZIP file, of one of two types:
 
 - **With documents**, to keep your library safe or move it to another tablet. It holds the files, the [notebooks](#notebooks), your reading
-  statuses, To Read list, favourites, pages and dates, the settings of each EPUB, Markdown and HTML file and the marks and comments in it, the details you gave Markdown
+  statuses, To Read list, favourites, pages and dates, the zoom and locks you left each document with, the settings of each EPUB, Markdown and HTML file and the marks and comments in it, the details you gave Markdown
   and HTML files, and the app's own settings, such as how Browse is sorted, the [calligraphy pen's pressure](#calibrate-the-calligraphy-pen)
   and [what translates](#translate-text).
-- **Without documents**, a small file with only the reading statuses, To Read list, favourites, pages and dates, the settings of each
+- **Without documents**, a small file with only the reading statuses, To Read list, favourites, pages and dates, the zoom and locks you left each document with, the settings of each
   EPUB, Markdown and HTML file, the marks and comments in it, the details you gave Markdown and HTML files, and how Browse is sorted. It has no notebooks, and no handwriting or marks from PDFs, which are in the files. Use it when
   the files are already safe elsewhere, for example to set up a second tablet that holds the same documents. It can't
   bring back a lost document. **Inbox** and **Trash** are greyed out, as they don't apply.
