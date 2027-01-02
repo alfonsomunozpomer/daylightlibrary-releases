@@ -20,7 +20,7 @@ A button's shape says what it does:
 - An **underlined link** with an arrow out of a square opens a page outside the app.
 
 A button that would change nothing right now is grey. A window that only tells you something closes with its cross. In one
-that asks something, a tap outside it or Android's Back is the same as **Cancel**.
+that asks something, a tap outside it or Android's Back is the same as **Cancel**, or **Not now**.
 
 * Contents
 {:toc}
@@ -119,11 +119,12 @@ an icon at the bottom: the arrow into a folder moves everything to a folder you 
 ### Add Markdown and HTML files that are in the library folder
 
 Other apps may have put Markdown and HTML files in your library folder that you don't want in the library, such as
-notes or parts of a program. So the app asks about them once for each library folder:
+notes or parts of a program. So the app asks about them for each library folder, until you choose one of the first two:
 
 - **Add them** puts them all in the library, and those that appear in the folder later too.
 - **Leave them out** changes nothing. They count as other files. To add them later, open **Settings** and tap
   **Add Markdown and HTML files** under **Library folder**. It is greyed out when there are none left to add.
+- **Not now** closes the question, and the app asks again the next time it starts.
 
 Files that you add yourself, with **Add files** or by sharing them, are always in the library.
 
@@ -310,7 +311,7 @@ then tap **Use**. The arrows at the top step through months and years.
 - **Unread** hides the dates started and finished, but the app keeps them until you start or finish again.
 
 <figure class="small">
-<img src="assets/images/status.png" width="574" height="926" loading="lazy" alt="The Reading status window: a star and the title, the status and dates, the buttons Unread, Start and Finish, and the To Read switch.">
+<img src="assets/images/status.png" width="574" height="936" loading="lazy" alt="The Reading status window: the title and authors, the status and dates, the buttons Unread, Start and Finish, and the To Read switch.">
 <figcaption>The window behind <strong>Status</strong></figcaption>
 </figure>
 
@@ -335,11 +336,10 @@ read it again.
 
 Add a document to your favourites to find it again quickly:
 
-- In the **Library** or **Browse**, tap **⋮** beside it and **Status**. Then tap the star
-  to the left of the title.
+- In the **Library** or **Browse**, tap **⋮** beside it and then the star.
 - While reading, show the bars and tap the star at the top right, beside **Status**.
 
-The star turns solid black. In the **Status** window, it is saved with everything else when you close the window.
+The star turns solid black. A bar at the bottom of the list has **Undo**.
 
 A favourite has a black star in the top left corner of its picture. In the **Library** it comes before the other documents in the
 same folder. To see all your favourites, open the **Browse**
@@ -348,7 +348,10 @@ sidebar and tap **Favourites**, below **To Read**.
 To take a document off the list, tap the star again.
 
 Favourites are kept in the app, not in the files. They stay with a document when you move or rename it, and backups
-include them. Ticked documents in the Trash have no star in the bar. Use **Status** behind **⋮** there.
+include them. Documents in the Trash have no star to tap, but one that was a favourite still is when you restore it.
+
+A notebook [without a document](#notebooks-without-a-document) has a star behind **⋮** like any other document. A document and its own notebook share one star: add either
+and both are favourites. In **Notebooks**, the star of a document's notebook is beside its bin, and the favourites come first.
 
 #### Favourite folders
 
@@ -382,16 +385,16 @@ there are no files at all, apart from hidden ones, which are not counted.
 ### The actions of a document or folder
 
 Tap **⋮** beside a document or folder. Its actions slide in from the right over the row, and a cross takes the place of the
-three dots. A document has **Status** and **Details** above, and three icons below them. A folder has only the icons:
+three dots. A document has **Status** and **Details** above, and four icons below them. A notebook has the same without **Status**, and a folder has only the icons:
 
 <figure class="wide">
-<img src="assets/images/actions.png" width="1184" height="265" loading="lazy" alt="One row of the list with its actions open: Status and Details above three icons, and a cross.">
+<img src="assets/images/actions.png" width="1184" height="269" loading="lazy" alt="One row of the list with its actions open: Status and Details above four icons, the first a black star, and a cross.">
 <figcaption>The actions of a document</figcaption>
 </figure>
 
 | Icon | What it does |
 | --- | --- |
-| A star, only for a folder | **Add to favourites**, or **Remove from favourites** if it is filled. See [Favourite folders](#favourite-folders) |
+| A star | **Add to favourites**, or **Remove from favourites** if it is filled. See [Favourites](#favourites) |
 | A text box with a cursor | **Rename** |
 | An arrow into a folder | **Move to folder** |
 | A bin | **Remove**, which moves it to the Trash |
@@ -415,7 +418,7 @@ To move many at once, see [Work on many documents at once](#work-on-many-documen
 Tap **⋮** beside a document or folder:
 
 - The text box with a cursor, **Rename**, changes its name in the library folder. To change a document's title, use
-  [Details](#titles-authors-and-tags). A folder's name is in the box and selected: type another, and press Enter on the keyboard to rename the folder, or tap **Cancel**.
+  [Details](#titles-authors-and-tags). The name is in the box and selected, for a file without its extension, such as *.pdf*, which has to stay. Type another, and press Enter on the keyboard to rename it, or tap **Cancel**.
 - The bin, **Remove**, moves it to the Trash. A folder keeps everything inside it.
 
 To rename many files in one go, see [Rename many files](#rename-many-files).
@@ -1040,7 +1043,7 @@ In an EPUB, Markdown or HTML file, if the words of a mark are no longer in the f
 ### Saving
 
 There is no save button. In a PDF, your writing is saved into the file when you turn the page, when you pause for a
-while, when you open **Details** or close the document, and when you leave the app or the screen turns
+while, about once a minute if you write on without a pause, when you open **Details** or close the document, and when you leave the app or the screen turns
 off. A comment is saved at once. Rotating the DC-1 keeps your writing, and undo still works afterwards. The bar at the bottom says **Saved** or **Not saved yet**, under the
 page number.
 
@@ -1363,7 +1366,7 @@ below the library folder. It lists every notebook of a document by the title of 
 [without a document](#notebooks-without-a-document) that you put there. Those have a notepad beside their number of pages, and **⋮** with the same actions as in a folder.
 **Move to folder** takes one from there to a folder, or from a folder to **Notebooks**. Notebooks without a document in other folders are listed in those folders.
 
-The bin beside a notebook of a document moves only the notebook to the Trash, and
+The star beside a notebook of a document adds the document and the notebook to your [favourites](#favourites). It is grey if the document is not found. The bin moves only the notebook to the Trash, and
 **Restore** there gives it back to its document. Going back from a notebook you opened here returns to this list. If you go on to its document and leave
 from there, you are in the document's folder.
 
@@ -1388,7 +1391,7 @@ An empty box such as **DOI** has a made-up example in grey. It goes away as you 
 </figure>
 
 The details are saved inside the PDF or EPUB, so they travel with the file.
-**Cancel**, or Android's Back, drops what you typed.
+**Cancel**, or Android's Back, drops what you typed. If the file cannot be read, there is only a cross.
 
 A Markdown or HTML file is never changed. The app reads its details from the top of the file: the front matter of
 Markdown (the lines between two rows of `---`), or its first heading if there is no title there, and the `<title>` and
@@ -1574,6 +1577,8 @@ holds:
   keep.
   Favourites, marks and comments in EPUBs, Markdown and HTML files, and documents on the To Read list, are added to the ones you have.
   So are favourite folders that hold a document in this library.
+
+While a backup with documents is being restored, **Stop** ends it. The library stays as it was, and the files restored so far stay in the folder you picked.
 
 If the backup is locked, the app asks for its password first. A wrong password changes nothing.
 
