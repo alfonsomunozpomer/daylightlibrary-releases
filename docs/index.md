@@ -168,8 +168,8 @@ When you add several files, you can give the same answer for the rest of the bat
 ## Finding documents
 
 <figure>
-<img src="assets/images/library.png" width="1184" height="1584" loading="lazy" alt="The Library view: the Inbox, the Notebooks, the Trash, two folders, a notebook, and two documents with their pictures, titles and authors.">
-<figcaption>The <strong>Library</strong> view. Under the folders is a notebook of its own, and then a favourite that is being read and has a notebook</figcaption>
+<img src="assets/images/library.png" width="1184" height="1584" loading="lazy" alt="The Library view: the Inbox, the Notebooks, the Trash, two folders, the first with a star in its icon, a document with a star, a notebook, and another document, with their pictures and titles.">
+<figcaption>The <strong>Library</strong> view. Papers is a favourite folder, so it comes before Books. Under the folders is a favourite that is being read and has a notebook, and then a notebook of its own</figcaption>
 </figure>
 
 The tabs at the top switch between two views. **Library** shows your folders. **Browse** shows every
@@ -200,10 +200,10 @@ way back to the library.
 
 ### Sort
 
-The **Library** view is always in alphabetical order. The Inbox, the Notebooks and the Trash come first, then the folders by name and
-the documents by title.
+The **Library** view is always in alphabetical order. The Inbox, the Notebooks and the Trash come first, then your [favourite folders](#favourite-folders), the
+other folders, your [favourite documents](#favourites) and the other documents, each by name or title. It is the same inside every folder.
 
-For another order, tap **Browse** and then **Sort**, the first button under the tabs. A panel slides in at the left with the ways to order the
+For another order, tap **Browse** and then **Sort**, the second button under the tabs. A panel slides in at the left with the ways to order the
 documents, and moves the list to the right. The one with a dot is the order in use. Choosing another closes the panel, and so does its cross or
 another tap on **Sort**. You can use the list beside the panel while it is open.
 
@@ -270,9 +270,9 @@ Tap **Clear** there, or use Android's Back, to return to the documents you saw b
 
 - The format tabs above the list show **All** documents or only **PDF**, **EPUB**, **MD** (Markdown) or **HTML**.
 - The sidebar starts with your [To Read](#to-read) list and your [Favourites](#favourites). Then come
-  reading statuses, areas, topics, forms, versions and authors, with the number of documents in each. The button to the left
-  of the format tabs opens and closes it. With the tablet on its side it is open from the start.
-- The sidebar shares its place with **Sort** and **Search**, so only one of them is open at a time. It comes back when you close the other one, or tap its
+  reading statuses, areas, topics, forms, versions and authors, with the number of documents in each. The first button under the
+  tabs opens and closes it. With the tablet on its side it is open from the start.
+- The sidebar shares its place with **Sort** and **Search**, whose buttons are beside its own, so only one of them is open at a time. It comes back when you close the other one, or tap its
   button. What you picked in it stays in use meanwhile, and is named above the list.
 
 Tap a value in the sidebar to show only its documents. One value applies at a time, so tapping another
@@ -341,13 +341,26 @@ Add a document to your favourites to find it again quickly:
 
 The star turns solid black. In the **Status** window, it is saved with everything else when you close the window.
 
-A favourite has a black star in the top left corner of its picture. To see them all, open the **Browse**
+A favourite has a black star in the top left corner of its picture. In the **Library** it comes before the other documents in the
+same folder. To see all your favourites, open the **Browse**
 sidebar and tap **Favourites**, below **To Read**.
 
 To take a document off the list, tap the star again.
 
 Favourites are kept in the app, not in the files. They stay with a document when you move or rename it, and backups
-include them. A folder can't be a favourite, and ticked documents in the Trash have no star in the bar. Use **Status** behind **⋮** there.
+include them. Ticked documents in the Trash have no star in the bar. Use **Status** behind **⋮** there.
+
+#### Favourite folders
+
+To keep a folder at hand, tap **⋮** beside it in the **Library** and then the star. The folder gets a black star in the middle of its
+icon and moves up, before the other folders in the same place. Several favourites are in alphabetical order. They also come first when you
+pick a folder to move something to. For several folders at once, [select them](#work-on-many-documents-at-once) and tap the star at the bottom.
+
+To make it an ordinary folder again, tap **⋮** and the star, which is now filled. Either way, a bar at the bottom has **Undo**.
+
+A folder stays a favourite when you rename or move it in the app, and when you restore it from the Trash. If you rename or move it in
+another app, add it again. Favourite folders are not under **Favourites** in **Browse**, which lists documents only, and what is in a
+favourite folder doesn't become a favourite. Backups include them.
 
 ## Organising the library
 
@@ -358,7 +371,8 @@ Folders in the **Library** view are real folders inside your library folder.
 - **Open a folder** by tapping it. The books beside the library's name become a
   caret, which goes back up.
 - **Make a folder** with **New folder**, the folder with a plus. It goes inside the folder that is
-  open. The Inbox, the Notebooks and the Trash cannot hold new folders.
+  open, or from **Browse** in the folder that you last had open in **Library**. The window's title says that folder's whole path, or as much of it as fits. The name
+  **New folder** is in the box and selected, with a number if there is one already: type another, or leave it. Then press Enter on the keyboard to make the folder, or tap **Cancel**. The Inbox, the Notebooks and the Trash cannot hold new folders: if you last had one of them open, **Browse** makes the folder at the top of the library.
 - **Make a notebook** with **New notebook**, the black button with a notepad beside it, in the folder that is open, and type its title. See [Notebooks without a document](#notebooks-without-a-document).
 
 Each folder's row says what is in it and in the folders inside it, for example *12 documents, 3 other
@@ -377,6 +391,7 @@ three dots. A document has **Status** and **Details** above, and three icons bel
 
 | Icon | What it does |
 | --- | --- |
+| A star, only for a folder | **Add to favourites**, or **Remove from favourites** if it is filled. See [Favourite folders](#favourite-folders) |
 | A text box with a cursor | **Rename** |
 | An arrow into a folder | **Move to folder** |
 | A bin | **Remove**, which moves it to the Trash |
@@ -400,7 +415,7 @@ To move many at once, see [Work on many documents at once](#work-on-many-documen
 Tap **⋮** beside a document or folder:
 
 - The text box with a cursor, **Rename**, changes its name in the library folder. To change a document's title, use
-  [Details](#titles-authors-and-tags).
+  [Details](#titles-authors-and-tags). A folder's name is in the box and selected: type another, and press Enter on the keyboard to rename the folder, or tap **Cancel**.
 - The bin, **Remove**, moves it to the Trash. A folder keeps everything inside it.
 
 To rename many files in one go, see [Rename many files](#rename-many-files).
@@ -410,7 +425,8 @@ To rename many files in one go, see [Rename many files](#rename-many-files).
 When you move, rename or remove something, a black bar at the bottom says what was done. Tap **Undo** on it within 5 seconds to take it
 back, also for many documents at once.
 
-It does the same when you [select documents](#work-on-many-documents-at-once) and tap the star. **Undo** changes only what the
+It does the same when you add a document or folder to your favourites in the **Library**, or take it off them, as it then changes places. It also does when you
+[select documents and folders](#work-on-many-documents-at-once) and tap the star. **Undo** changes only what the
 star changed, so a document that was a favourite before stays one.
 
 The bar also shows, with **Undo**, when a document leaves the list you are looking at because you removed it from your favourites or changed
@@ -426,12 +442,12 @@ What you removed can still be restored from [the Trash](#the-trash) later. **Del
 2. Tap the ones you want. **Select all** selects everything in the list, or nothing when everything is
    selected already. At its right is how many are selected.
 3. Tap an icon at the bottom:
-   - The star adds the selected documents to your favourites. It is filled when all of them are favourites already, and
-     then removes them from your favourites. It leaves folders and what is in them as they are, so it is grey when you
-     have selected only folders.
+   - The star adds the selected documents and folders to your favourites. It is filled when all of them are favourites already, and
+     then removes them from your favourites. It leaves what is in the folders as it is.
    - The arrow into a folder lets you pick a folder to move them to, as for one document.
    - The bin moves them to the Trash.
-   - In the Trash, there are two buttons with words instead: **Restore**, and **Delete**, which asks first.
+   - In the Trash, there are two icons instead: the arrow that curves back, **Restore**, and the bin with a cross, **Delete**, which asks
+     first.
 4. To stop selecting, tap the black ticked box again, or use Android's Back. Selecting also stops by itself once the documents are
    moved, removed, restored or deleted.
 
@@ -482,7 +498,7 @@ becomes **Redo**. Both work until you close the screen. They keep their status, 
 favourites stay favourites.
 
 - A document that is missing any detail in the pattern is not renamed. These are listed below the others, under
-  **Files that can't be renamed**, with what each one is missing. Tap **Details** to fill it in, and the
+  **Files that cannot be renamed**, with what each one is missing. Tap **Details** to fill it in, and the
   file moves to **Files to rename**. [Claude can fill in what is missing](#fill-in-many-documents).
 - Files that already have the name the pattern gives are not listed.
 - With two or more authors, the name has the first one and *et al.*
@@ -498,14 +514,18 @@ or always if you turn on **Always show the Trash** in **Settings**, below the li
 what is in it, for example *2 documents and 3 other files in 4 folders*, or *3 empty folders*. Documents in it do not
 appear in **Browse**. Open it and tap **⋮** beside an item. A document has **Status** and **Details** there too. The two icons are:
 
-- The arrow that curves back, **Restore**, puts it back where it was.
+- The arrow that curves back, **Restore**, puts it back where it was, under the name it had. If something else there has that name by now, the
+  app says so and the item stays in the Trash. Rename or move the other one first.
 - The bin with a cross, **Delete**, removes the file or folder from the tablet for good, after asking you to confirm. This
-  cannot be undone. The marks in an EPUB, Markdown or HTML file are deleted too. A folder goes with everything in it, and the question names files in it that the
-  library does not show, such as pictures or notes. A document's [notebook](#notebooks) goes with it, and the question says how many pages it has. One that is [a PDF kept in its
+  cannot be undone. The marks in an EPUB, Markdown or HTML file are deleted too. A folder goes with everything in it, and the question counts the files in it that the
+  library does not show, such as pictures or notes, as *other files*. A document's [notebook](#notebooks) goes with it, and the question says how many pages it has. One that is [a PDF kept in its
   folder](#import-a-pdf-as-a-notebook) stays, unless you tick the box in the question.
 
-To empty the Trash, tap the ticked box beside **Library** and **Browse**, then **Select all**, and **Delete** in the bar below. That deletes its folders and everything else in it,
-also files that the library does not show. The app asks once, says how many documents and other files go, and that it can't be undone. The marks and comments in EPUBs, Markdown and HTML files in it
+The Trash can hold several documents or folders with the same name. The later ones get a number there, such as *Report (2).pdf*, and lose it
+when you restore them.
+
+To empty the Trash, tap the ticked box beside **Library** and **Browse**, then **Select all**, and the bin with a cross, **Delete**, in the bar below. That deletes its folders and everything else in it,
+also files that the library does not show. The app asks once, and says how many documents, folders and other files go. The marks and comments in EPUBs, Markdown and HTML files in it
 go too. To restore or delete only some, [tick only those](#work-on-many-documents-at-once).
 
 ### Changes made in other apps
@@ -1085,7 +1105,9 @@ turn it on in the notebook. A notebook without a document doesn't have it.
 ### See the document through the page
 
 At the bottom left of a page of the notebook is a slider, between a book and a notepad. Slide it towards the book to see the document through the
-page, fainter or darker, for example to write beside its lines. Your writing stays black. Slide it all the way back to the notepad, at the right, for plain paper.
+page, for example to write beside its lines. The further you go, the darker the document and the fainter your notes, with the lines or dots of the page. Halfway you
+can read both, and even at the book your notes stay in sight. The pen writes as faint as the rest. It is only on the screen: the file keeps your writing black. Slide it
+all the way back to the notepad, at the right, for plain paper and black notes.
 
 Behind a note is the page or the words that it is about, and behind any other page, the place where you left the document. When you zoom in on the
 notebook, the document behind it stays as it is. Where the document is wider than the page of the notebook, such as a book with the DC-1 on its side, it
@@ -1094,14 +1116,15 @@ shows beside it too. The slider stays where you put it, also when the bars are h
 The slider is grey when the document can't be shown, for example because its password hasn't been typed. If the page that a note is about [has changed](#what-a-note-says), the bar says so in place of the slider. A [notebook without a document](#notebooks-without-a-document) has none.
 
 <figure>
-<img src="assets/images/through.png" width="1184" height="1584" loading="lazy" alt="The same page of the notebook, with the text of page 4 in grey behind the handwriting and the slider in the middle.">
+<img src="assets/images/through.png" width="1184" height="1584" loading="lazy" alt="The same page of the notebook, with the text of page 4 in grey behind the handwriting, which is dark grey, and the slider in the middle.">
 <figcaption>The same note, with the slider halfway</figcaption>
 </figure>
 
 ### Notebooks without a document
 
 For notes that aren't about a document, make a notebook on its own. Tap **New notebook**, the black button with a notepad and a plus, in the **Library** view
-or in **Browse**. It goes in the folder that is open. From **Browse**, it goes in the folder that you last had open in **Library**. The title of the window says which.
+or in **Browse**. It goes in the folder that is open. From **Browse**, it goes in the folder that you last had open in **Library**. The title of the window says which, with the
+folders it is in, such as **New notebook in Papers / Tides / 2026**. When that is too long for the window, an ellipsis stands for the folders in the middle.
 To keep it with your [other notebooks](#find-your-notebooks), open **Notebooks** first. In the Trash the button is grey.
 
 The app asks for the title and suggests the day, such as **Notebook, 29 December 2026**, with a number for others in the same folder. Type another title, which replaces it, or leave it.
@@ -1112,8 +1135,7 @@ Then press Enter on the keyboard to make the notebook, or tap **Cancel**.
 <figcaption>The title of a new notebook</figcaption>
 </figure>
 
-It opens on a blank page like the [last one you picked](#page-style-and-size). If you kept the suggested title and leave the notebook as it is, without writing, adding a page, changing its
-style or size, or giving it another title, a keyword or a star, it isn't kept.
+It opens on a blank page like the [last one you picked](#page-style-and-size). It stays in the library when you close it, also if you write nothing in it.
 
 It is a document of your library like any other, in **Browse** too. You can search for its title, make it a favourite, tag it, move it, rename its file or remove it. These are different:
 
@@ -1209,7 +1231,8 @@ A page of the notebook can be for several pages of a PDF. It is in the notebook 
   pages of the document from the one you are reading, with a tick for each that is linked. Tick others and tap **Save**. For a page without links, the chain shows the
   pages of the document at once.
 - To unlink a page, take its tick away in either place. Without any links, it is no longer a note. It stays in the notebook with what is written on it.
-- In **All pages**, a note with several links has a small chain with the number of links.
+- In **All pages**, the line under a note says which pages it is for, such as **Note for 3, 5 and 7**. With more than three pages, it says the first two and how many
+  more there are.
 - In an EPUB, Markdown or HTML file, you link and unlink from the document. The page with a chain is there for the first words on the screen, and removes the
   links of a page to any words that show.
 
@@ -1226,7 +1249,12 @@ notebook, where it opens or adds a note. Set it up once, in the tablet's own set
 
 While you read, the button opens the note for the page, or adds one if there is none. In an EPUB, Markdown or HTML file, that is a note about words on
 the screen. Use it again to go back to where you were. From a note with several links, that is where you left the document. A note added with the
-button is removed when you leave it if you wrote nothing on it and didn't change its style or size, so a press by mistake leaves nothing behind. In **All pages** the button does nothing.
+button is removed when you leave it if you wrote nothing on it and didn't change its style or size, so a press by mistake leaves nothing behind.
+
+In **All pages**, the button goes to all the pages of the other one: from the document to its notebook, and from the notebook to its document. It adds no
+note there. If the document has no notebook yet, this makes an empty one, as the notepad in the toolbar does, and it is removed when you leave it with
+nothing in it. A text that [scrolls](#scroll-or-turn-pages) doesn't have **All pages**, so there the button goes from those of its notebook to where you
+left the text. A notebook without a document has nowhere to go, and a message says so.
 
 When Daylight Library isn't open, or is behind another app, the button opens it or brings it to the front, and adds nothing. **Settings** has these steps
 too, under **Button for notes**.
@@ -1509,7 +1537,7 @@ A backup is one ZIP file, of one of two types:
   statuses, To Read list, favourites, pages and dates, the zoom and locks you left each document with, the settings of each EPUB, Markdown and HTML file and the marks and comments in it, the details you gave Markdown
   and HTML files, and the app's own settings, such as how Browse is sorted, the [calligraphy pen's pressure](#calibrate-the-calligraphy-pen)
   and [what translates](#translate-text).
-- **Without documents**, a small file with only the reading statuses, To Read list, favourites, pages and dates, the zoom and locks you left each document with, the settings of each
+- **Without documents**, a small file with only the reading statuses, To Read list, favourites, favourite folders, pages and dates, the zoom and locks you left each document with, the settings of each
   EPUB, Markdown and HTML file, the marks and comments in it, the details you gave Markdown and HTML files, and how Browse is sorted. It has no notebooks, and no handwriting or marks from PDFs, which are in the files. Use it when
   the files are already safe elsewhere, for example to set up a second tablet that holds the same documents. It can't
   bring back a lost document. **Inbox** and **Trash** are greyed out, as they don't apply.
@@ -1545,6 +1573,7 @@ holds:
   anything. If a document has a different status, page or EPUB settings on this tablet, you choose which to
   keep.
   Favourites, marks and comments in EPUBs, Markdown and HTML files, and documents on the To Read list, are added to the ones you have.
+  So are favourite folders that hold a document in this library.
 
 If the backup is locked, the app asks for its password first. A wrong password changes nothing.
 
@@ -1621,7 +1650,7 @@ Tap **Check key** in **Settings**, and check the Wi-Fi connection.
 
 - **The icon is grey**: in **Settings**, under **Translation**, choose a service that can be used.
 - **Offline Translator has no pack or no voice for a language yet**: tap the underlined **Offline Translator** in the message and download the language of the text, and the one you translate into. Then come back and tap **Try again**, or the loudspeaker.
-- **Offline Translator can't tell which language it is**: this can happen on a page with few words, or in languages that are much alike, such as Danish and Norwegian. Choose it with **From**, in the panel.
+- **Offline Translator cannot tell which language this is**: this can happen on a page with few words, or in languages that are much alike, such as Danish and Norwegian. Choose it with **From**, in the panel.
 - **The line under the translation says "but into" another language**: that is the default language of Offline Translator, which its older versions use for a language they don't have. Update that app.
 - **"This looks like English already"**, or another language: if the text is in another one, choose it with **From**. If it is right, choose another language with **To**.
 
