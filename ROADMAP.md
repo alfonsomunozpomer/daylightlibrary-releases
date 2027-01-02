@@ -43,9 +43,10 @@ All of this is released, and is in the version to download.
 
 ## Next
 
-- **2.2: a choice of AI vendor:** choose which company's AI fills in a document's details, not only Claude, and see
+- **2.2: favourite folders**, with a star on their icon and listed before the others.
+- **2.3: a choice of AI vendor:** choose which company's AI fills in a document's details, not only Claude, and see
   the cost per document. Also, words of a document added to a note from the note itself.
-- **2.3: a dark mode.**
+- **2.4: a dark mode.**
 
 ## Later
 
